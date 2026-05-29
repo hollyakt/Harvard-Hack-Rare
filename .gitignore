@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.ipynb_checkpoints/
+.env
+
+# Local CHB-MIT data — do not commit
+data/
+*.edf
+*.edf.seizures
+*.h5

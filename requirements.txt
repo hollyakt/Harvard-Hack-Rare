@@ -1,0 +1,14 @@
+matplotlib
+pandas
+numpy
+scipy
+seaborn
+mne
+beautifulsoup4
+requests
+wget
+h5py
+tables
+kaggle
+wfdb
+pyEDFlib
